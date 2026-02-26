@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawVerse | Premium Pet Lifestyle</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar-custom" id="navbar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="#" class="brand-logo">PawVerse.</a>
+            <ul class="nav-links d-none d-md-flex">
+                <li><a href="#categories">Collections</a></li>
+                <li><a href="#features">Experience</a></li>
+                <li><a href="#products">Boutique</a></li>
+            </ul>
+            <div class="nav-actions d-flex align-items-center gap-4">
+                <a href="#" class="search-icon" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </a>
+                <a href="#contact" class="btn-premium btn-sm">Join the Club</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section" id="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-color: #4A5553; background-image: url('https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=2000&q=80');"></div>
+            <div class="slide" style="background-color: #8D7762; background-image: url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=2000&q=80');"></div>
+            <div class="slide" style="background-color: #3B4B59; background-image: url('https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=2000&q=80');"></div>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content" id="hero-content">
+            <span class="hero-subtitle reveal-text">Elevating the bond</span>
+            <h1 class="hero-title reveal-text delay-1" id="hero-title">Exquisite Avians</h1>
+            <p class="hero-desc reveal-text delay-2">Discover a world where nature meets modern luxury.</p>
+            <a href="#categories" class="btn-glass reveal-text delay-3 mt-4">Explore Lifestyle</a>
+        </div>
+    </header>
+
+    <div class="as-seen-in">
+        <div class="container d-flex flex-column flex-md-row justify-content-center align-items-center gap-4 gap-md-5">
+            <span class="ticker-title">As featured in</span>
+            <div class="ticker-logos d-flex gap-4 gap-md-5">
+                <span class="logo-font">VOGUE Pets</span>
+                <span class="logo-font">GQ Lifestyle</span>
+                <span class="logo-font">Architectural Digest</span>
+            </div>
+        </div>
+    </div>
+
+    <section id="categories" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Featured Companions</h2>
+                <p class="section-subtitle">Curated categories for the modern enthusiast.</p>
+            </div>
+            
+            <div class="row g-4 mt-5">
+                <div class="col-md-4 reveal delay-1">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front" style="background-color: #9CAEA2; background-image: url('https://plus.unsplash.com/premium_photo-1669673987089-7dee9e83a7c4?q=80&w=701&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+                                <div class="card-overlay">
+                                    <h3>Avian Grace</h3>
+                                </div>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Avian Grace</h3>
+                                <p class="meta-desc">Rare & Exotic • Expertly Hand-Raised</p>
+                                <p>Experience the vibrant beauty and intelligence of our sustainably raised avian companions.</p>
+                                <a href="#" class="btn-outline">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 reveal delay-2">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front" style="background-color: #8D7762; background-image: url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80');">
+                                <div class="card-overlay">
+                                    <h3>Loyal Kin</h3>
+                                </div>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Loyal Kin</h3>
+                                <p class="meta-desc">Pedigree • Behavioral Excellence</p>
+                                <p>From prestigious lineages, our four-legged companions offer unparalleled loyalty and elegance.</p>
+                                <a href="#" class="btn-outline">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 reveal delay-3">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front" style="background-color: #3B4B59; background-image: url('https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80');">
+                                <div class="card-overlay">
+                                    <h3>Aquatic Zen</h3>
+                                </div>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Aquatic Zen</h3>
+                                <p class="meta-desc">Serene • Ecosystems</p>
+                                <p>Bring tranquility to your space with our premium selection of exotic fish and reptiles.</p>
+                                <a href="#" class="btn-outline">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section section-padding relative">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">The PawVerse Standard</h2>
+            </div>
+            
+            <div class="row g-4 mt-5">
+                <div class="col-lg-4 col-md-6 reveal delay-1">
+                    <div class="glass-card">
+                        <div class="glass-icon">🌿</div>
+                        <h4>Organic Nutrition</h4>
+                        <p>Sustainably sourced, human-grade ingredients tailored to your companion's exact biological needs. Quality you can trace.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 reveal delay-2">
+                    <div class="glass-card">
+                        <div class="glass-icon">🎖️</div>
+                        <h4>Certified Lineage</h4>
+                        <p>Partnering exclusively with ethical breeders who prioritize health, temperament, and impeccable genetic history.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 reveal delay-3">
+                    <div class="glass-card">
+                        <div class="glass-icon">✨</div>
+                        <h4>Spa & Grooming</h4>
+                        <p>Bespoke aesthetic services utilizing botanical treatments for optimal coat and skin health, delivered with care.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section-padding">
+        <div class="container">
+            <div class="section-header d-flex flex-column flex-md-row justify-content-between align-items-md-end reveal">
+                <div class="text-left-custom">
+                    <h2 class="section-title left-align">Curated Boutique</h2>
+                    <p class="section-subtitle">Essentials refined.</p>
+                </div>
+                <a href="#" class="btn-outline d-none d-md-inline-block mt-3 mt-md-0">Shop All</a>
+            </div>
+
+            <div class="row g-4 mt-4">
+                <div class="col-md-3 col-sm-6 reveal delay-1">
+                    <div class="product-card">
+                        <div class="product-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=600&q=80" alt="Premium Collar" class="product-img">
+                            <button class="quick-add-btn">Quick Add</button>
+                        </div>
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>5.0</span></div>
+                            <h5>Leather Heritage Collar</h5>
+                            <span class="price">$120.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal delay-2">
+                    <div class="product-card">
+                        <div class="product-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=600&q=80" alt="Organic Treats" class="product-img">
+                            <button class="quick-add-btn">Quick Add</button>
+                        </div>
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>4.9</span></div>
+                            <h5>Botanical Treat Blend</h5>
+                            <span class="price">$45.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal delay-3">
+                    <div class="product-card">
+                        <div class="product-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80" alt="Ceramic Bowl" class="product-img">
+                            <button class="quick-add-btn">Quick Add</button>
+                        </div>
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>5.0</span></div>
+                            <h5>Artisan Ceramic Bowl</h5>
+                            <span class="price">$85.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal delay-4">
+                    <div class="product-card">
+                        <div class="product-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=600&q=80" alt="Cashmere Bed" class="product-img">
+                            <button class="quick-add-btn">Quick Add</button>
+                        </div>
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>4.8</span></div>
+                            <h5>Cashmere Lounger</h5>
+                            <span class="price">$350.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 d-block d-md-none reveal">
+                <a href="#" class="btn-outline w-100">Shop All</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section-padding bg-beige-darker reveal">
+        <div class="container text-center">
+            <h2 class="section-title mb-5">Inner Circle Voices</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <p class="testimonial-text">"The curated lineage and holistic care approach at PawVerse is unmatched. It’s not just a brand; it’s a commitment to the art of animal companionship."</p>
+                    <span class="testimonial-author">— Eleanor V., New York</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section section-padding reveal">
+        <div class="container text-center">
+            <h2 class="section-title">Join the Inner Circle</h2>
+            <p class="section-subtitle mb-4">Get exclusive access to our next rare collection and holistic guides.</p>
+            <form class="newsletter-form d-flex justify-content-center">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">→</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer-custom">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h2 class="brand-logo mb-2">PawVerse.</h2>
+                    <p class="footer-text">Elevating pet lifestyle to an art form.</p>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0 d-flex justify-content-center">
+                    <ul class="footer-links">
+                        <li><a href="#">Boutique</a></li>
+                        <li><a href="#">Journal</a></li>
+                        <li><a href="#">Concierge</a></li>
+                        <li><a href="#">Terms of Care</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-md-end d-flex justify-content-center justify-content-md-end">
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram">In</a>
+                        <a href="#" aria-label="Pinterest">Pt</a>
+                        <a href="#" aria-label="Facebook">Fb</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PawVerse Premium Pet Lifestyle. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
